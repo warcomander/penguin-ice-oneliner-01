@@ -6,7 +6,7 @@ Writes a single pitch line (<=199 chars) to /output/entry.txt.
 
 import os
 
-LINE = "Every penguin here is standing on free ice. This block comes with what yours doesn't: a warranty, a serial number, and a waiting list of emperors who'll pay double once you waddle off."
+LINE = "Free ice is under your feet, so I'm not selling ice. I'm selling the only block with a certificate, a serial number, and five emperors already bidding double for it."
 
 def main():
     os.makedirs("/output", exist_ok=True)
